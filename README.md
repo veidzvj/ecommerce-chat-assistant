@@ -1,1 +1,1 @@
-# ecommerce-chat-assistant
+# E-Commerce Chat Assistant
